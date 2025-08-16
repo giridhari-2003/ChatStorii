@@ -1,0 +1,10 @@
+rds-dump-cardstorii-db-20250806
+rds-dump-cardstorii-db-20250806.tar
+
+User_agents/main_con.py
+User_agents/myexpt.ipynb
+User_agents/__pycache__/*
+User_agents/try.ipynb
+User_agents/voicebot.json
+User_agents/.env
+try.py
